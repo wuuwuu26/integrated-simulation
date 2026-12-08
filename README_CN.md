@@ -14,6 +14,19 @@
 - **[Elastic-Tracker](https://github.com/ZJU-FAST-Lab/Elastic-Tracker)** — 面向灵活空中跟踪的时空轨迹规划器（⭐ 333）
 - **[Fast-Perching](https://github.com/ZJU-FAST-Lab/Fast-Perching)** — 面向空中栖停的实时轨迹规划（⭐ 124）
 
+### 仿真效果
+
+三个算法都运行在同一张统一地图中（`40×40×3 m`，120 个 perlin 随机盒障碍，随机种子 `510`）。下图使用仓库的真实地图参数与配色，示意各规划器的行为，并非实时截图。
+
+| EGO-Planner（task 1） | Elastic-Tracker（task 2–4） | Fast-Perching（task 5） |
+|:---:|:---:|:---:|
+| ![EGO-Planner](./docs/images/ego_planner.jpg) | ![Elastic-Tracker](./docs/images/elastic_tracker.jpg) | ![Fast-Perching](./docs/images/fast_perching.jpg) |
+| 面向目标的局部 B 样条重规划，绕开障碍 | 对运动目标进行时空跟踪（单机 / 双机 / 无人机+车） | 高速滑翔降落到栖停面 |
+
+共享地图的三维视图（`z` 最高约 4 m）：
+
+<p align="center"><img src="./docs/images/map_overview_3d.jpg" alt="三维地图总览" width="70%"></p>
+
 # 2. 标准编译
 **测试系统**：Ubuntu 20.04 + ros-noetic
 

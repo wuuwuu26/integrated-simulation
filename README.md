@@ -14,6 +14,19 @@ This repository integrates the following open-source projects from [ZJU-FAST-Lab
 - **[Elastic-Tracker](https://github.com/ZJU-FAST-Lab/Elastic-Tracker)** — A spatio-temporal trajectory planner for flexible aerial tracking (⭐ 333)
 - **[Fast-Perching](https://github.com/ZJU-FAST-Lab/Fast-Perching)** — Real-time trajectory planning for aerial perching (⭐ 124)
 
+### Simulation results
+
+Each algorithm runs in the same unified map (`40×40×3 m`, 120 perlin-box obstacles, seed `510`). The figures below are schematic renderings of each planner's behaviour drawn with the repository's real map parameters and colour scheme, not live screenshots.
+
+| EGO-Planner (task 1) | Elastic-Tracker (task 2–4) | Fast-Perching (task 5) |
+|:---:|:---:|:---:|
+| ![EGO-Planner](./docs/images/ego_planner.jpg) | ![Elastic-Tracker](./docs/images/elastic_tracker.jpg) | ![Fast-Perching](./docs/images/fast_perching.jpg) |
+| Goal-directed local B-spline replanning around obstacles | Spatio-temporal tracking of a moving target (1 drone / 2 drones / drone+car) | Aggressive glide onto the perch surface |
+
+The shared map, in 3D (`z` up to ~4 m):
+
+<p align="center"><img src="./docs/images/map_overview_3d.jpg" alt="3D map overview" width="70%"></p>
+
 # 2. Standard Compilation
 **System used to test**: Ubuntu 20.04 with ros-noetic  
 
