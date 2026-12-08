@@ -16,16 +16,27 @@
 
 ### 仿真效果
 
-三个算法都运行在同一张统一地图中（`40×40×3 m`，120 个 perlin 随机盒障碍，随机种子 `510`）。下图使用仓库的真实地图参数与配色，示意各规划器的行为，并非实时截图。
+三个算法都运行在同一张统一地图中（`40×40×3 m`，120 个 perlin 随机盒障碍，随机种子 `510`）。下面的动图来自各**上游项目官方的仿真录屏**，展示的就是各规划器真实的运行效果。
 
-| EGO-Planner（task 1） | Elastic-Tracker（task 2–4） | Fast-Perching（task 5） |
-|:---:|:---:|:---:|
-| ![EGO-Planner](./docs/images/ego_planner.jpg) | ![Elastic-Tracker](./docs/images/elastic_tracker.jpg) | ![Fast-Perching](./docs/images/fast_perching.jpg) |
-| 面向目标的局部 B 样条重规划，绕开障碍 | 对运动目标进行时空跟踪（单机 / 双机 / 无人机+车） | 高速滑翔降落到栖停面 |
+**EGO-Planner**（task 1）——在密集障碍中自主局部重规划（RViz）：
 
-共享地图的三维视图（`z` 最高约 4 m）：
+<p align="center"><img src="docs/images/ego_planner_sim.gif" alt="EGO-Planner 仿真" width="72%"></p>
 
-<p align="center"><img src="./docs/images/map_overview_3d.jpg" alt="三维地图总览" width="70%"></p>
+**Elastic-Tracker**（task 2–4）——对运动目标进行时空跟踪：
+
+<p align="center">
+  <img src="docs/images/elastic_tracker_sim1.gif" alt="Elastic-Tracker 仿真 1" width="49%">
+  <img src="docs/images/elastic_tracker_sim2.gif" alt="Elastic-Tracker 仿真 2" width="49%">
+</p>
+
+**Fast-Perching**（task 5）——高速滑翔并降落到栖停面：
+
+<p align="center">
+  <img src="docs/images/fast_perching_sim1.gif" alt="Fast-Perching 仿真 1" width="49%">
+  <img src="docs/images/fast_perching_sim2.gif" alt="Fast-Perching 仿真 2" width="49%">
+</p>
+
+> 动图来源：[ego-planner](https://github.com/ZJU-FAST-Lab/ego-planner)（`pictures/sim_demo.gif`）、[Elastic-Tracker](https://github.com/ZJU-FAST-Lab/Elastic-Tracker)（`figs/sim1.gif`、`figs/sim2.gif`）、[Fast-Perching](https://github.com/ZJU-FAST-Lab/Fast-Perching)（`figs/perching1.gif`、`figs/perching2.gif`）。版权归原作者所有。
 
 # 2. 标准编译
 **测试系统**：Ubuntu 20.04 + ros-noetic

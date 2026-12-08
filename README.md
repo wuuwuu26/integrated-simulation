@@ -14,18 +14,29 @@ This repository integrates the following open-source projects from [ZJU-FAST-Lab
 - **[Elastic-Tracker](https://github.com/ZJU-FAST-Lab/Elastic-Tracker)** — A spatio-temporal trajectory planner for flexible aerial tracking (⭐ 333)
 - **[Fast-Perching](https://github.com/ZJU-FAST-Lab/Fast-Perching)** — Real-time trajectory planning for aerial perching (⭐ 124)
 
-### Simulation results
+### Simulation demos
 
-Each algorithm runs in the same unified map (`40×40×3 m`, 120 perlin-box obstacles, seed `510`). The figures below are schematic renderings of each planner's behaviour drawn with the repository's real map parameters and colour scheme, not live screenshots.
+Each algorithm runs in the same unified map (`40×40×3 m`, 120 perlin-box obstacles, seed `510`). The demos below are the official simulation captures from each upstream project, so they show exactly how each planner behaves.
 
-| EGO-Planner (task 1) | Elastic-Tracker (task 2–4) | Fast-Perching (task 5) |
-|:---:|:---:|:---:|
-| ![EGO-Planner](./docs/images/ego_planner.jpg) | ![Elastic-Tracker](./docs/images/elastic_tracker.jpg) | ![Fast-Perching](./docs/images/fast_perching.jpg) |
-| Goal-directed local B-spline replanning around obstacles | Spatio-temporal tracking of a moving target (1 drone / 2 drones / drone+car) | Aggressive glide onto the perch surface |
+**EGO-Planner** (task 1) — autonomous local replanning around dense obstacles, RViz:
 
-The shared map, in 3D (`z` up to ~4 m):
+<p align="center"><img src="docs/images/ego_planner_sim.gif" alt="EGO-Planner simulation" width="72%"></p>
 
-<p align="center"><img src="./docs/images/map_overview_3d.jpg" alt="3D map overview" width="70%"></p>
+**Elastic-Tracker** (task 2–4) — spatio-temporal tracking of a moving target:
+
+<p align="center">
+  <img src="docs/images/elastic_tracker_sim1.gif" alt="Elastic-Tracker simulation 1" width="49%">
+  <img src="docs/images/elastic_tracker_sim2.gif" alt="Elastic-Tracker simulation 2" width="49%">
+</p>
+
+**Fast-Perching** (task 5) — aggressive glide and landing onto the perch surface:
+
+<p align="center">
+  <img src="docs/images/fast_perching_sim1.gif" alt="Fast-Perching simulation 1" width="49%">
+  <img src="docs/images/fast_perching_sim2.gif" alt="Fast-Perching simulation 2" width="49%">
+</p>
+
+> Source of the demos: [ego-planner](https://github.com/ZJU-FAST-Lab/ego-planner) (`pictures/sim_demo.gif`), [Elastic-Tracker](https://github.com/ZJU-FAST-Lab/Elastic-Tracker) (`figs/sim1.gif`, `figs/sim2.gif`), [Fast-Perching](https://github.com/ZJU-FAST-Lab/Fast-Perching) (`figs/perching1.gif`, `figs/perching2.gif`). All rights belong to their original authors.
 
 # 2. Standard Compilation
 **System used to test**: Ubuntu 20.04 with ros-noetic  
